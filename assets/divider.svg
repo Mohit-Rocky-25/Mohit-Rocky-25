@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="16" viewBox="0 0 880 16" role="presentation">
+<style>
+  .dot { animation: run 5s ease-in-out infinite alternate; }
+  @keyframes run { from { transform: translateX(0); } to { transform: translateX(836px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<line x1="0" y1="8" x2="880" y2="8" stroke="#26261F" stroke-width="1"/>
+<g class="dot"><rect x="0" y="6" width="44" height="4" rx="2" fill="#FAFF69"/></g>
+</svg>
