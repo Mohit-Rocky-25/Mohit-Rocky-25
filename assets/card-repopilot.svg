@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="224" viewBox="0 0 880 224" role="img" aria-label="RepoPilot: Codebase intelligence for any GitHub repository">
+<style>
+  .t { font: 700 24px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #F2F2EC; letter-spacing: -.4px; }
+  .tag { font: 400 14px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #8E8E84; }
+  .fact { font: 400 14px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #F2F2EC; opacity: 0; animation: fade .7s ease-out forwards; }
+  .chip { font: 500 11px ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace; fill: #8E8E84; }
+  .pill { font: 600 10.5px ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace; fill: #5BC0F8; letter-spacing: 1.6px; }
+  .edge { animation: edge 6s 1.4s linear infinite; }
+  @keyframes fade { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+  @keyframes edge { from { transform: translateX(-260px); } to { transform: translateX(900px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fact { opacity: 1; } .edge { display: none; } }
+</style>
+<defs>
+  <linearGradient id="g1" x1="0" x2="1">
+    <stop offset="0" stop-color="#5BC0F8" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#5BC0F8" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#5BC0F8" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="c1"><rect width="880" height="224" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#c1)">
+  <rect width="880" height="224" fill="#11110F"/>
+  <rect width="5" height="224" fill="#5BC0F8"/>
+  <g class="edge"><rect y="0" width="260" height="2" fill="url(#g1)"/></g>
+  <text class="t" x="34" y="48">RepoPilot</text>
+  <text class="tag" x="34" y="72">Codebase intelligence for any GitHub repository</text>
+  <rect x="803" y="30" width="53" height="24" rx="12" fill="none" stroke="#5BC0F8" stroke-opacity=".55"/>
+  <text class="pill" x="829.5" y="46" text-anchor="middle">LIVE</text>
+  <circle cx="38" cy="108" r="2.5" fill="#5BC0F8"/><text class="fact" x="52" y="112" style="animation-delay:0.35s">Repo explorer, symbol search, 3D architecture map, stack-trace analyzer</text><circle cx="38" cy="132" r="2.5" fill="#5BC0F8"/><text class="fact" x="52" y="136" style="animation-delay:0.5s">Grounded Q&amp;A with an optional local model through Ollama</text><circle cx="38" cy="156" r="2.5" fill="#5BC0F8"/><text class="fact" x="52" y="160" style="animation-delay:0.6499999999999999s">Next.js 14 App Router, strict TypeScript, Zod validation, 42 tests</text>
+  <rect x="34" y="192" width="91" height="24" rx="12" fill="none" stroke="#26261F"/><text x="79.5" y="208" text-anchor="middle" class="chip">Next.js 14</text><rect x="133" y="192" width="91" height="24" rx="12" fill="none" stroke="#26261F"/><text x="178.5" y="208" text-anchor="middle" class="chip">TypeScript</text><rect x="232" y="192" width="77" height="24" rx="12" fill="none" stroke="#26261F"/><text x="270.5" y="208" text-anchor="middle" class="chip">Three.js</text><rect x="317" y="192" width="70" height="24" rx="12" fill="none" stroke="#26261F"/><text x="352.0" y="208" text-anchor="middle" class="chip">Mermaid</text><rect x="395" y="192" width="42" height="24" rx="12" fill="none" stroke="#26261F"/><text x="416.0" y="208" text-anchor="middle" class="chip">Zod</text><rect x="445" y="192" width="63" height="24" rx="12" fill="none" stroke="#26261F"/><text x="476.5" y="208" text-anchor="middle" class="chip">Ollama</text><rect x="516" y="192" width="63" height="24" rx="12" fill="none" stroke="#26261F"/><text x="547.5" y="208" text-anchor="middle" class="chip">Vitest</text>
+</g>
+<rect x=".5" y=".5" width="879" height="223" rx="14" fill="none" stroke="#26261F"/>
+</svg>
