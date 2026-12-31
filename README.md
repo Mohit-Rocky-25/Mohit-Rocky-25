@@ -4,17 +4,19 @@
 
 <br>
 
-I'm a second-year B.Tech CSE (Core) student at VIT-AP. I build tools end to end: a written spec first, then tests and verification scripts, then the product. My largest project, HireFlow, has 2,900+ automated tests behind its scoring engine, and I hold its claims to what those tests can prove.
+I'm a second-year B.Tech CSE (Core) student at VIT-AP. I build tools end to end: a written spec first, then tests and verification scripts, then the product. HireFlow, my largest project, is deployed and free to use, with 2,900+ automated tests behind it.
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="assets/stats.svg" alt="220 project briefs and 202 opportunities live on HireFlow, 2,900+ automated tests on HireFlow, 42 on RepoPilot" width="100%">
 
-## Selected work
+<br><br>
 
-<a href="https://github.com/Mohit-Rocky-25/hireflow">
-  <img src="assets/card-hireflow.svg" alt="HireFlow: resume and job-fit tooling for CS students in India" width="100%">
+<img src="assets/h-work.svg" alt="Selected work" width="100%">
+
+<a href="https://hireflowco.vercel.app">
+  <img src="assets/card-hireflow.svg" alt="HireFlow: free career tools for Indian engineers. Build Briefs, Opportunities and Careers are live. ATS Roaster and TalentLens are in development." width="100%">
 </a>
 <br><br>
-<a href="https://github.com/Mohit-Rocky-25/RepoPilot">
+<a href="https://repo-pilot-git.vercel.app">
   <img src="assets/card-repopilot.svg" alt="RepoPilot: codebase intelligence for any GitHub repository" width="100%">
 </a>
 <br><br>
@@ -22,33 +24,32 @@ I'm a second-year B.Tech CSE (Core) student at VIT-AP. I build tools end to end:
 
 <br>
 
-RepoPilot is live at [repo-pilot-git.vercel.app](https://repo-pilot-git.vercel.app).
+Source: [HireFlow](https://github.com/Mohit-Rocky-25/hireflow) and [RepoPilot](https://github.com/Mohit-Rocky-25/RepoPilot)
 
-<img src="assets/divider.svg" alt="" width="100%">
+<br>
 
-## How I work
+<img src="assets/h-how.svg" alt="How I work" width="100%">
 
-- **Specs before code.** Each feature starts as a written requirement with acceptance checks.
-- **Verification over trust.** A change counts only after a script proves it. HireFlow ships with its own verification command for the scoring engine.
-- **Claims the tests can back.** HireFlow's flagship tools, the ATS Resume Roaster and TalentLens, stay marked "coming soon" until their accuracy holds on fresh resumes, not just the ones used while building.
+<img src="assets/principles.svg" alt="Specs before code. Verification over trust. Claims tests can back." width="100%">
 
-<img src="assets/divider.svg" alt="" width="100%">
+<br><br>
 
-## Toolbox
+<img src="assets/h-toolbox.svg" alt="Toolbox" width="100%">
 
 <img src="assets/skills.svg" alt="TypeScript, JavaScript, Python, React, Next.js, Vite, Tailwind CSS, Zustand, React Router, Zod, Three.js, Vitest, Git, Vercel, Supabase Auth, Ollama, Node.js, Mermaid, Raspberry Pi, sensors and IoT" width="100%">
 
-<img src="assets/divider.svg" alt="" width="100%">
+<br><br>
 
-## Right now
+<img src="assets/h-now.svg" alt="Right now" width="100%">
 
-- Raising HireFlow's resume-and-JD matching accuracy, measured on fresh Indian resumes across domains
-- Preparing HireFlow for public release
-- Looking for a software engineering internship for summer 2027
+- Hardening HireFlow's two flagship tools, the ATS Roaster and TalentLens. They stay in development until their accuracy holds on fresh Indian resumes.
+- Growing HireFlow's Build Briefs and Opportunities.
+- Looking for a software engineering internship for summer 2027.
 
-<!--
-  Add your contact line here before merging, for example:
+<br>
 
-  ## Contact
-  [Email](mailto:YOUR_EMAIL) · [LinkedIn](https://www.linkedin.com/in/YOUR_HANDLE)
--->
+<img src="assets/h-contact.svg" alt="Find me" width="100%">
+
+<a href="https://hireflowco.vercel.app"><img src="assets/btn-hireflow.svg" alt="HireFlow, hireflowco.vercel.app" width="250"></a>
+<a href="https://repo-pilot-git.vercel.app"><img src="assets/btn-repopilot.svg" alt="RepoPilot, repo-pilot-git.vercel.app" width="250"></a>
+<img src="assets/btn-portfolio.svg" alt="Portfolio, coming soon" width="250">

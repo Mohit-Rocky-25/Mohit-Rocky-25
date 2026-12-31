@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="56" viewBox="0 0 250 56" role="img" aria-label="HireFlow hireflowco.vercel.app">
+<style>
+  .bl { font: 700 15px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #F2F2EC; }
+  .bs { font: 500 10.5px ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace; fill: #8E8E84; letter-spacing: 1px; }
+  .shine { animation: sh 5s ease-in-out infinite; }
+  @keyframes sh { 0% { transform: translateX(-120px); } 55%,100% { transform: translateX(290px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#FAFF69" stop-opacity="0"/><stop offset=".5" stop-color="#FAFF69" stop-opacity=".16"/><stop offset="1" stop-color="#FAFF69" stop-opacity="0"/></linearGradient>
+  <clipPath id="bc"><rect width="250" height="56" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#bc)">
+  <rect width="250" height="56" fill="#11110F"/>
+  <g class="shine"><rect width="120" height="56" fill="url(#sg)"/></g>
+  <rect width="4" height="56" fill="#FAFF69"/>
+</g>
+<rect x=".5" y=".5" width="249" height="55" rx="14" fill="none" stroke="#26261F"/>
+<text class="bl" x="22" y="26">HireFlow</text>
+<text class="bs" x="22" y="42">hireflowco.vercel.app</text>
+</svg>
