@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="48" viewBox="0 0 880 48" role="img" aria-label="Selected work">
+<style>
+  .n { font: 600 12px ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace; fill: #FAFF69; letter-spacing: 2px; }
+  .h { font: 700 22px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #F2F2EC; letter-spacing: -.3px; }
+  .ln { stroke: #26261F; stroke-width: 1; }
+  .acc { stroke: #FAFF69; stroke-width: 2; stroke-dasharray: 60; stroke-dashoffset: 60; animation: d 1s .2s ease-out forwards; }
+  @keyframes d { to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .acc { stroke-dashoffset: 0; } }
+</style>
+<text class="n" x="0" y="26">01</text>
+<text class="h" x="44" y="28">Selected work</text>
+<line class="ln" x1="0" y1="42" x2="880" y2="42"/>
+<line class="acc" x1="0" y1="42" x2="60" y2="42"/>
+</svg>

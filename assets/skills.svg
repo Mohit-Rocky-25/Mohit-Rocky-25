@@ -1,11 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="100" viewBox="0 0 880 100" role="img" aria-label="Tools and technologies used across my projects">
-<style>
-  .sk { font: 500 13px ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace; fill: #F2F2EC; }
-  .r0 { animation: m0 46s linear infinite; }@keyframes m0 { from { transform: translateX(0px); } to { transform: translateX(-1169px); } }
+<style>.sk { font: 500 13px ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace; fill: #F2F2EC; }.r0 { animation: m0 46s linear infinite; }@keyframes m0 { from { transform: translateX(0px); } to { transform: translateX(-1169px); } }
 .r1 { animation: m1 40s linear infinite; }@keyframes m1 { from { transform: translateX(-1008px); } to { transform: translateX(0px); } }
-
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-</style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
 <defs>
   <linearGradient id="fadeL" x1="0" x2="1"><stop offset="0" stop-color="#0B0B0A"/><stop offset="1" stop-color="#0B0B0A" stop-opacity="0"/></linearGradient>
   <linearGradient id="fadeR" x1="1" x2="0"><stop offset="0" stop-color="#0B0B0A"/><stop offset="1" stop-color="#0B0B0A" stop-opacity="0"/></linearGradient>
